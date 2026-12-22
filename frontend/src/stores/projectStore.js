@@ -7,7 +7,7 @@ const projects = [
     title: 'Categoriza Brasil',
     description: 'Um sistema onde a vigilancia pode avaliar os estabelecimentos que comercializam alimentos e emitir um selo de classificação',
     technologies: ['Django', 'Bootstrap5', 'PostgreSQL', 'Docker','Python'],
-    github_url: 'https://github.com/labedufn/categoriza-categorizabrasil-sistema/tree/main',
+    github_url: null,
   },
   {
     title: 'Sistema de Analise Preditiva de Homicidios',
@@ -59,11 +59,12 @@ const TECH_ICONS = {
   'TensorFlow': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg',
   'Scikit-Learn': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg',
   'Bootstrap': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg',
+  'Bootstrap5': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg',
   'Keras': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg',
   'Vue.js': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg',
   'Plotly': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/plotly/plotly-original.svg',
-  'CesiumJS': 'image://public/celsiumjs.png',
-  'MetaTrader5': 'image://public/Metatrader_5.png',
+  'CesiumJS': 'image:///celsiumjs.png',
+  'MetaTrader5': 'image:///MetaTrader_5.png',
   'HTML': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg',
   'CSS': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg',
   'JavaScript': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg',
@@ -90,16 +91,6 @@ const skills = [
   { name: 'Bootstrap',         level: 65, color: 'from-purple-500 to-violet-600',  description: 'Framework CSS para interfaces responsivas, componentizadas e prontas para produção.', category: 'Frontend'        },
   { name: 'React',             level: 65, color: 'from-cyan-400 to-sky-500',        description: 'Biblioteca declarativa para construção de interfaces SPA com componentes reutilizáveis e estado reativo.', category: 'Frontend' },
 ]
-
-const radarAxes = [
-  { name: 'Frontend',        max: 100 },
-  { name: 'Backend',         max: 100 },
-  { name: 'Machine Learning', max: 100 },
-  { name: 'DevOps',          max: 100 },
-  { name: 'Banco de Dados',  max: 100 },
-]
-
-const radarValues = [78, 90, 85, 80, 80]
 
 export const useProjectStore = defineStore('projects', () => {
   // ── Reactive state ──
@@ -132,8 +123,6 @@ export const useProjectStore = defineStore('projects', () => {
     PROJECTS_LOGOS,
     TECH_ICONS,
     skills,
-    radarAxes,
-    radarValues,
     // Reactive state
     selectedProject,
     isRotating,

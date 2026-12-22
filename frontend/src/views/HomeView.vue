@@ -5,6 +5,7 @@ import NavBar from '../components/home/NavBar.vue'
 import HeroSection from '../components/home/HeroSection.vue'
 import ServicesSection from '../components/home/ServicesSection.vue'
 import ProjectsSection from '../components/home/ProjectsSection.vue'
+import TechnicalSkills from '../components/home/TechnicalSkills.vue'
 import ContactSection from '../components/home/ContactSection.vue'
 
 /* ── Navbar scroll state ── */
@@ -34,7 +35,9 @@ function scrollTo(id) {
     />
 
     <HeroSection @scroll-to="scrollTo" />
+    <ServicesSection />
     <ProjectsSection />
+    <TechnicalSkills />
     <ContactSection />
   </div>
 </template>

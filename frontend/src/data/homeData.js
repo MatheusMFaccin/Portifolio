@@ -8,6 +8,7 @@ export const navLinks = [
   { label: 'Início', target: 'hero' },
   { label: 'Serviços', target: 'servicos' },
   { label: 'Projetos', target: 'projetos' },
+  { label: 'Tecnologias', target: 'tecnologias' },
   { label: 'Contato', target: 'contato' },
 ]
 
@@ -73,11 +74,13 @@ export const services = [
 ]
 
 export const projectsSection = {
-  badge: 'Mapa interativo',
-  title: 'Projetos e Habilidades',
-  description:
+  badge: 'Portfólio',
+  title: 'Projetos',
+  graphDescription:
     'Explore o grafo interativo abaixo. Clique nos nós para ver detalhes de cada projeto e as tecnologias utilizadas.',
   badgeColor: 'text-violet-400',
+  githubLabel: 'Ver no GitHub',
+  privateLabel: 'Repositório privado',
 }
 
 export const contactSection = {
@@ -179,7 +182,9 @@ export const aboutMeData = {
 }
 
 export const techStackSection = {
+  badge: 'Habilidades',
   title: 'Tecnologias',
+  description: 'Selecione uma tecnologia para ver o nível e como eu a utilizo.',
 }
 
 export const projectsListSection = {
