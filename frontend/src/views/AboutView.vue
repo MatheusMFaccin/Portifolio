@@ -2,22 +2,22 @@
 </script>
 
 <template>
-  <div class="w-full min-h-screen bg-gray-50 dark:bg-gray-950 flex flex-col items-center justify-center p-8 transition-colors duration-300">
-    <div class="max-w-2xl w-full bg-white dark:bg-gray-900 border border-gray-200 dark:border-gray-800 rounded-2xl p-8 shadow-sm">
+  <div class="w-full min-h-screen bg-neutral-50 dark:bg-black flex flex-col items-center justify-center p-8 transition-colors duration-300">
+    <div class="max-w-2xl w-full bg-white dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 rounded-2xl p-8 shadow-sm">
       
       <router-link
         to="/"
-        class="inline-flex items-center gap-2 text-sm font-medium text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-white transition-colors mb-8"
+        class="inline-flex items-center gap-2 text-sm font-medium text-neutral-500 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white transition-colors mb-8"
       >
         <i class="bi bi-arrow-left"></i>
         Voltar
       </router-link>
 
-      <h1 class="text-2xl font-bold text-gray-900 dark:text-gray-100 mb-6">
+      <h1 class="text-2xl font-bold text-neutral-900 dark:text-neutral-100 mb-6">
         Sobre Mim
       </h1>
 
-      <div class="space-y-4 text-gray-600 dark:text-gray-400 leading-relaxed">
+      <div class="space-y-4 text-neutral-600 dark:text-neutral-400 leading-relaxed">
         <p>
           Desenvolvedor Full-Stack especializado em Python, Django e FastAPI,
           com atuação em Ciência de Dados, Machine Learning e infraestrutura DevOps.
@@ -27,9 +27,9 @@
 
         <p>
           Este portfólio utiliza 
-          <strong class="text-gray-900 dark:text-gray-200 font-medium">Vue 3</strong>,
-          <strong class="text-gray-900 dark:text-gray-200 font-medium">ECharts-GL</strong>
-          e <strong class="text-gray-900 dark:text-gray-200 font-medium">TailwindCSS</strong> para entregar 
+          <strong class="text-neutral-900 dark:text-neutral-200 font-medium">Vue 3</strong>,
+          <strong class="text-neutral-900 dark:text-neutral-200 font-medium">ECharts-GL</strong>
+          e <strong class="text-neutral-900 dark:text-neutral-200 font-medium">TailwindCSS</strong> para entregar 
           uma experiência interativa de visualização de dados geoespaciais.
         </p>
       </div>

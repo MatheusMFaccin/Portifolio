@@ -95,22 +95,22 @@ const TECH_ICONS = {
 }
 
 const skills = [
-  { name: 'Python',            level: 95, color: 'from-blue-400 to-blue-600',      description: 'Linguagem principal para automação, análise de dados, backend e machine learning.',  category: 'Backend'          },
-  { name: 'HTML',              level: 90, color: 'from-orange-500 to-red-500',     description: 'Linguagem de marcação para estruturação semântica de páginas web e acessibilidade.', category: 'Frontend'         },
-  { name: 'CSS',               level: 85, color: 'from-blue-400 to-indigo-500',    description: 'Estilização de interfaces com layouts modernos, animações, responsividade e design system.', category: 'Frontend'      },
-  { name: 'JavaScript',        level: 88, color: 'from-yellow-400 to-amber-600',   description: 'Linguagem dinâmica para interatividade, manipulação do DOM e lógica de aplicações web.', category: 'Frontend'        },
-  { name: 'Scikit-Learn',      level: 85, color: 'from-orange-400 to-red-500',     description: 'Implementação de modelos clássicos de ML: regressão, classificação e clustering.',   category: 'Machine Learning' },
-  { name: 'PostgreSQL',        level: 85, color: 'from-cyan-400 to-blue-500',      description: 'Banco relacional robusto para aplicações web, analytics e dados geoespaciais.',     category: 'Banco de Dados'   },
-  { name: 'TensorFlow',        level: 82, color: 'from-orange-500 to-amber-600',   description: 'Criação e treinamento de modelos de deep learning para visão computacional e NLP.', category: 'Machine Learning' },
-  { name: 'Docker',            level: 82, color: 'from-sky-400 to-cyan-500',       description: 'Containerização e orquestração de ambientes reproduzíveis de desenvolvimento e produção.', category: 'DevOps'       },
-  { name: 'Tailwind CSS',      level: 80, color: 'from-teal-400 to-cyan-500',      description: 'Framework CSS utility-first para construção rápida de interfaces consistentes e responsivas.', category: 'Frontend'    },
-  { name: 'FastAPI',           level: 78, color: 'from-teal-400 to-emerald-500',   description: 'Framework moderno para APIs REST assíncronas com validação automática e OpenAPI.',    category: 'Backend'          },
-  { name: 'Django',            level: 75, color: 'from-green-700 to-green-900',     description: 'Framework web completo com ORM, admin nativo e escalabilidade para aplicações robustas.', category: 'Backend'       },
-  { name: 'Keras',             level: 75, color: 'from-red-400 to-rose-600',       description: 'API de alto nível para prototipagem rápida e experimentação com redes neurais.',     category: 'Machine Learning' },
-  { name: 'Vue.js',            level: 72, color: 'from-emerald-400 to-green-600',  description: 'Framework progressivo para interfaces web reativas com componentização reativa.',   category: 'Frontend'         },
-  { name: 'TypeScript',        level: 70, color: 'from-blue-500 to-indigo-600',    description: 'Superset tipado do JavaScript para código mais seguro, escalável e de fácil manutenção.', category: 'Frontend'      },
-  { name: 'Bootstrap',         level: 65, color: 'from-purple-500 to-violet-600',  description: 'Framework CSS para interfaces responsivas, componentizadas e prontas para produção.', category: 'Frontend'        },
-  { name: 'React',             level: 65, color: 'from-cyan-400 to-sky-500',        description: 'Biblioteca declarativa para construção de interfaces SPA com componentes reutilizáveis e estado reativo.', category: 'Frontend' },
+  { name: 'Python',            description: 'Linguagem principal para automação, análise de dados, backend e machine learning.',  category: 'Backend'          },
+  { name: 'HTML',              description: 'Linguagem de marcação para estruturação semântica de páginas web e acessibilidade.', category: 'Frontend'         },
+  { name: 'CSS',               description: 'Estilização de interfaces com layouts modernos, animações, responsividade e design system.', category: 'Frontend'      },
+  { name: 'JavaScript',        description: 'Linguagem dinâmica para interatividade, manipulação do DOM e lógica de aplicações web.', category: 'Frontend'        },
+  { name: 'Scikit-Learn',      description: 'Implementação de modelos clássicos de ML: regressão, classificação e clustering.',   category: 'Machine Learning' },
+  { name: 'PostgreSQL',        description: 'Banco relacional robusto para aplicações web, analytics e dados geoespaciais.',     category: 'Banco de Dados'   },
+  { name: 'TensorFlow',        description: 'Criação e treinamento de modelos de deep learning para visão computacional e NLP.', category: 'Machine Learning' },
+  { name: 'Docker',            description: 'Containerização e orquestração de ambientes reproduzíveis de desenvolvimento e produção.', category: 'DevOps'       },
+  { name: 'Tailwind CSS',      description: 'Framework CSS utility-first para construção rápida de interfaces consistentes e responsivas.', category: 'Frontend'    },
+  { name: 'FastAPI',           description: 'Framework moderno para APIs REST assíncronas com validação automática e OpenAPI.',    category: 'Backend'          },
+  { name: 'Django',            description: 'Framework web completo com ORM, admin nativo e escalabilidade para aplicações robustas.', category: 'Backend'       },
+  { name: 'Keras',             description: 'API de alto nível para prototipagem rápida e experimentação com redes neurais.',     category: 'Machine Learning' },
+  { name: 'Vue.js',            description: 'Framework progressivo para interfaces web reativas com componentização reativa.',   category: 'Frontend'         },
+  { name: 'TypeScript',        description: 'Superset tipado do JavaScript para código mais seguro, escalável e de fácil manutenção.', category: 'Frontend'      },
+  { name: 'Bootstrap',         description: 'Framework CSS para interfaces responsivas, componentizadas e prontas para produção.', category: 'Frontend'        },
+  { name: 'React',             description: 'Biblioteca declarativa para construção de interfaces SPA com componentes reutilizáveis e estado reativo.', category: 'Frontend' },
 ]
 
 export const useProjectStore = defineStore('projects', () => {

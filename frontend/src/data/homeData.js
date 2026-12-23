@@ -15,13 +15,13 @@ export const contactEmail = 'faccinmatheus@gmail.com'
 
 export const heroBadge = {
   text: 'Ciência de Dados · Inteligência Artificial',
-  color: 'text-cyan-400',
+  color: 'text-orange-400',
 }
 
 export const heroTitle = {
   prefix: 'Matheus',
   highlight: 'Faccin',
-  gradient: 'from-cyan-400 via-blue-500 to-violet-500',
+  gradient: 'from-orange-400 to-orange-600',
 }
 
 export const heroSubtitle =
@@ -44,7 +44,7 @@ export const projectsSection = {
   title: 'Projetos',
   graphDescription:
     'Explore o grafo interativo abaixo. Clique nos nós para ver detalhes de cada projeto e as tecnologias utilizadas.',
-  badgeColor: 'text-violet-400',
+  badgeColor: 'text-orange-400',
   githubLabel: 'Ver no GitHub',
   privateLabel: 'Repositório privado',
 }
@@ -83,33 +83,33 @@ export const socialLinks = [
     href: 'https://github.com/MatheusMFaccin',
     icon: 'bi bi-github',
     label: 'GitHub',
-    hoverColor: 'hover:text-white',
-    hoverBorder: 'hover:border-gray-600',
-    hoverBg: 'hover:bg-gray-800',
+    hoverColor: 'hover:text-orange-400',
+    hoverBorder: 'hover:border-orange-500/30',
+    hoverBg: 'hover:bg-orange-500/10',
   },
   {
     href: 'https://www.linkedin.com/in/matheus-faccin-407ba0219/',
     icon: 'bi bi-linkedin',
     label: 'LinkedIn',
-    hoverColor: 'hover:text-blue-400',
-    hoverBorder: 'hover:border-blue-500/30',
-    hoverBg: 'hover:bg-blue-500/10',
+    hoverColor: 'hover:text-orange-400',
+    hoverBorder: 'hover:border-orange-500/30',
+    hoverBg: 'hover:bg-orange-500/10',
   },
   {
     href: 'https://www.instagram.com/matheusmfaccin/',
     icon: 'bi bi-instagram',
     label: 'Instagram',
-    hoverColor: 'hover:text-pink-400',
-    hoverBorder: 'hover:border-pink-500/30',
-    hoverBg: 'hover:bg-pink-500/10',
+    hoverColor: 'hover:text-orange-400',
+    hoverBorder: 'hover:border-orange-500/30',
+    hoverBg: 'hover:bg-orange-500/10',
   },
   {
     href: 'mailto:' + contactEmail,
     icon: 'bi bi-envelope',
     label: 'Email',
-    hoverColor: 'hover:text-cyan-400',
-    hoverBorder: 'hover:border-cyan-500/30',
-    hoverBg: 'hover:bg-cyan-500/10',
+    hoverColor: 'hover:text-orange-400',
+    hoverBorder: 'hover:border-orange-500/30',
+    hoverBg: 'hover:bg-orange-500/10',
   },
 ]
 
@@ -117,7 +117,7 @@ export const footer = {
   copyright: '© 2026 Matheus Faccin. Todos os direitos reservados.',
   madeWith: 'Feito com',
   icon: 'bi bi-heart-fill',
-  iconColor: 'text-red-500/60',
+  iconColor: 'text-orange-500/60',
   suffix: 'e muito café',
 }
 
@@ -145,7 +145,7 @@ export const aboutMeData = {
 export const techStackSection = {
   badge: 'Habilidades',
   title: 'Tecnologias',
-  description: 'Selecione uma tecnologia para ver o nível e como eu a utilizo.',
+  description: 'Selecione uma tecnologia para ver como eu a utilizo.',
 }
 
 export const projectsListSection = {

@@ -25,7 +25,7 @@ function scrollTo(id) {
 </script>
 
 <template>
-  <div class="min-h-screen text-gray-100 font-sans antialiased">
+  <div class="min-h-screen text-neutral-100 font-sans antialiased">
     <NavBar
       :is-scrolled="isScrolled"
       :mobile-menu-open="mobileMenuOpen"

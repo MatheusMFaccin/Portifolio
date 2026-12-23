@@ -29,7 +29,7 @@ async function copyEmail() {
 onBeforeUnmount(() => clearTimeout(timer))
 
 const iconButton =
-  'w-10 h-10 shrink-0 flex items-center justify-center rounded-lg text-lg text-gray-300 hover:text-cyan-400 hover:bg-white/10 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-cyan-400'
+  'w-10 h-10 shrink-0 flex items-center justify-center rounded-lg text-lg text-neutral-300 hover:text-orange-400 hover:bg-white/10 transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-orange-400'
 </script>
 
 <template>
@@ -49,7 +49,7 @@ const iconButton =
 
     <a
       :href="`mailto:${contactEmail}`"
-      class="h-10 min-w-10 flex items-center justify-center gap-2 rounded-lg lg:px-3 text-gray-300 hover:text-cyan-400 hover:bg-white/10 transition-colors focus-visible:outline-2 focus-visible:outline-cyan-400"
+      class="h-10 min-w-10 flex items-center justify-center gap-2 rounded-lg lg:px-3 text-neutral-300 hover:text-orange-400 hover:bg-white/10 transition-colors focus-visible:outline-2 focus-visible:outline-orange-400"
       :aria-label="`Enviar email para ${contactEmail}`"
       title="Enviar email"
     >
@@ -58,7 +58,7 @@ const iconButton =
     </a>
 
     <button type="button" :class="iconButton" aria-label="Copiar email" :title="copied ? 'Copiado!' : 'Copiar email'" @click="copyEmail">
-      <i class="bi" :class="copied ? 'bi-check-lg text-cyan-400' : 'bi-clipboard'" aria-hidden="true" />
+      <i class="bi" :class="copied ? 'bi-check-lg text-orange-400' : 'bi-clipboard'" aria-hidden="true" />
     </button>
     <span class="sr-only" role="status">{{ copied ? 'Email copiado' : '' }}</span>
   </div>

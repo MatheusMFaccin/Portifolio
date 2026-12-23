@@ -10,12 +10,12 @@ const store = useProjectStore()
 const chartContainer = ref(null)
 const chartInstance = shallowRef(null)
 
-// ─── Color palettes for project nodes (cyan/violet spectrum) ────────────────
-const PROJECT_COLORS = ['#06b6d4', '#8b5cf6', '#3b82f6', '#ec4899', '#f97316']
-const TECH_COLOR     = '#334155'
-const TECH_BORDER    = '#475569'
-const LINK_COLOR     = 'rgba(148, 163, 184, 0.45)'
-const LINK_HIGHLIGHT = 'rgba(6, 182, 212, 0.95)'
+// ─── Color palettes for project nodes (laranja, branco e cinza) ────────────────
+const PROJECT_COLORS = ['#f97316', '#ffffff', '#fdba74', '#a3a3a3', '#c2410c']
+const TECH_COLOR     = '#404040'
+const TECH_BORDER    = '#525252'
+const LINK_COLOR     = 'rgba(163, 163, 163, 0.45)'
+const LINK_HIGHLIGHT = 'rgba(249, 115, 22, 0.95)'
 
 // ─── Build graph data reactively from store ─────────────────────────────────
 // ─── Guarda o bounding box do grafo para auto-fit da câmera ─────────────────
@@ -64,7 +64,7 @@ const graphData = computed(() => {
         distance: 14,
         fontSize: 11,
         fontWeight: 600,
-        color: '#e2e8f0',
+        color: '#f5f5f5',
         formatter: (p) => {
           const name = p.data.name
           return name.length > 22 ? name.slice(0, 20) + '…' : name
@@ -203,7 +203,7 @@ const graphData = computed(() => {
         distance: 12,
         fontSize: 10,
         fontWeight: 500,
-        color: '#cbd5e1',
+        color: '#d4d4d4',
       },
     })
   }
@@ -269,17 +269,17 @@ const chartOption = computed(() => ({
   tooltip: {
     show: true,
     trigger: 'item',
-    backgroundColor: 'rgba(15, 23, 42, 0.92)',
-    borderColor: 'rgba(6, 182, 212, 0.3)',
+    backgroundColor: 'rgba(15, 15, 15, 0.92)',
+    borderColor: 'rgba(249, 115, 22, 0.3)',
     borderWidth: 1,
     padding: [8, 12],
-    textStyle: { color: '#e2e8f0', fontSize: 12 },
+    textStyle: { color: '#f5f5f5', fontSize: 12 },
     formatter: (params) => {
       if (!params.data) return ''
       const isProject = params.data.category === 0
       const icon = isProject ? '◆' : '◇'
       const typeLabel = isProject ? 'Projeto' : 'Tecnologia'
-      return `${icon} <b>${params.data.name}</b><br/><span style="color:#64748b;font-size:11px">${typeLabel}</span>`
+      return `${icon} <b>${params.data.name}</b><br/><span style="color:#a3a3a3;font-size:11px">${typeLabel}</span>`
     },
   },
   legend: { show: false },
@@ -414,7 +414,7 @@ defineExpose({ fitGraph })
 
     <!-- Subtle radial vignette over the graph -->
     <div class="absolute inset-0 pointer-events-none z-[1]"
-      style="background: radial-gradient(ellipse at center, transparent 55%, rgba(3,7,18,0.6) 100%)"
+      style="background: radial-gradient(ellipse at center, transparent 55%, rgba(0,0,0,0.6) 100%)"
     ></div>
 
     <!-- ══════════════════════════════════════════════════════════════════════
@@ -427,7 +427,7 @@ defineExpose({ fitGraph })
         v-if="store.selectedProject"
         class="absolute inset-0 md:inset-y-4 md:right-4 md:left-auto md:w-96 z-30 flex flex-col overflow-hidden rounded-none md:rounded-2xl"
         style="
-          background: rgba(15, 23, 42, 0.72);
+          background: rgba(15, 15, 15, 0.72);
           backdrop-filter: blur(24px) saturate(1.4);
           -webkit-backdrop-filter: blur(24px) saturate(1.4);
           border: none;
@@ -437,7 +437,7 @@ defineExpose({ fitGraph })
         "
       >
         <!-- Glow accent on top edge -->
-        <div class="h-[2px] w-full bg-gradient-to-r from-cyan-500/60 via-violet-500/40 to-transparent shrink-0"></div>
+        <div class="h-[2px] w-full bg-gradient-to-r from-orange-500/60 via-orange-500/40 to-transparent shrink-0"></div>
 
         <!-- Scrollable content area -->
         <div class="flex-1 overflow-y-auto p-6 sidebar-scroll">
@@ -445,7 +445,7 @@ defineExpose({ fitGraph })
           <!-- Header row -->
           <div class="flex items-start justify-between mb-5">
             <div class="flex-1 min-w-0">
-              <span class="inline-block text-[10px] font-semibold tracking-[0.18em] uppercase text-cyan-400/80 mb-1.5">
+              <span class="inline-block text-[10px] font-semibold tracking-[0.18em] uppercase text-orange-400/80 mb-1.5">
                 Projeto Selecionado
               </span>
               <h3 class="text-base font-bold text-white leading-snug pr-2">
@@ -454,7 +454,7 @@ defineExpose({ fitGraph })
             </div>
             <button
               @click="store.closePanel()"
-              class="w-8 h-8 shrink-0 flex items-center justify-center rounded-lg text-gray-500 hover:text-white hover:bg-white/10 transition-all duration-150 cursor-pointer bg-transparent border border-gray-700/40 hover:border-gray-600"
+              class="w-8 h-8 shrink-0 flex items-center justify-center rounded-lg text-neutral-500 hover:text-white hover:bg-white/10 transition-all duration-150 cursor-pointer bg-transparent border border-neutral-700/40 hover:border-neutral-600"
               aria-label="Fechar painel"
             >
               <i class="bi bi-x-lg text-sm"></i>
@@ -462,31 +462,31 @@ defineExpose({ fitGraph })
           </div>
 
           <!-- Divider -->
-          <div class="h-px w-full bg-gradient-to-r from-gray-700/50 via-gray-700/20 to-transparent mb-5"></div>
+          <div class="h-px w-full bg-gradient-to-r from-neutral-700/50 via-neutral-700/20 to-transparent mb-5"></div>
 
           <!-- Description -->
           <div class="mb-6">
-            <span class="block text-[10px] font-semibold tracking-[0.15em] uppercase text-gray-500 mb-2">
+            <span class="block text-[10px] font-semibold tracking-[0.15em] uppercase text-neutral-500 mb-2">
               Descrição
             </span>
-            <p class="text-sm leading-relaxed text-gray-300">
+            <p class="text-sm leading-relaxed text-neutral-300">
               {{ store.selectedProject.description }}
             </p>
           </div>
 
           <!-- City -->
           <div class="flex items-center gap-2 mb-6">
-            <div class="w-7 h-7 rounded-lg bg-gray-800/80 border border-gray-700/40 flex items-center justify-center">
-              <i class="bi bi-geo-alt text-xs text-cyan-400/70"></i>
+            <div class="w-7 h-7 rounded-lg bg-neutral-800/80 border border-neutral-700/40 flex items-center justify-center">
+              <i class="bi bi-geo-alt text-xs text-orange-400/70"></i>
             </div>
-            <span class="text-xs font-medium text-gray-400 tracking-wide">
+            <span class="text-xs font-medium text-neutral-400 tracking-wide">
               {{ store.selectedProject.city }}
             </span>
           </div>
 
           <!-- Technologies -->
           <div class="mb-6">
-            <span class="block text-[10px] font-semibold tracking-[0.15em] uppercase text-gray-500 mb-3">
+            <span class="block text-[10px] font-semibold tracking-[0.15em] uppercase text-neutral-500 mb-3">
               Tecnologias
             </span>
             <div class="flex flex-wrap gap-2">
@@ -495,9 +495,9 @@ defineExpose({ fitGraph })
                 :key="tech"
                 class="inline-flex items-center px-2.5 py-1 text-[11px] font-medium tracking-wide rounded-lg border transition-colors duration-150"
                 style="
-                  color: #a78bfa;
-                  background: rgba(139, 92, 246, 0.08);
-                  border-color: rgba(139, 92, 246, 0.18);
+                  color: #fdba74;
+                  background: rgba(249, 115, 22, 0.08);
+                  border-color: rgba(249, 115, 22, 0.18);
                 "
               >
                 {{ tech }}
@@ -514,18 +514,18 @@ defineExpose({ fitGraph })
               rel="noopener noreferrer"
               class="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl text-xs font-semibold tracking-wide no-underline transition-all duration-200 group"
               style="
-                color: #22d3ee;
-                background: rgba(6, 182, 212, 0.08);
-                border: 1px solid rgba(6, 182, 212, 0.18);
+                color: #fb923c;
+                background: rgba(249, 115, 22, 0.08);
+                border: 1px solid rgba(249, 115, 22, 0.18);
               "
-              @mouseenter="$event.target.style.background = 'rgba(6, 182, 212, 0.15)'; $event.target.style.borderColor = 'rgba(6, 182, 212, 0.35)'"
-              @mouseleave="$event.target.style.background = 'rgba(6, 182, 212, 0.08)'; $event.target.style.borderColor = 'rgba(6, 182, 212, 0.18)'"
+              @mouseenter="$event.target.style.background = 'rgba(249, 115, 22, 0.15)'; $event.target.style.borderColor = 'rgba(249, 115, 22, 0.35)'"
+              @mouseleave="$event.target.style.background = 'rgba(249, 115, 22, 0.08)'; $event.target.style.borderColor = 'rgba(249, 115, 22, 0.18)'"
             >
               <i class="bi bi-github text-sm"></i>
               Ver no GitHub
               <i class="bi bi-arrow-up-right text-[10px] opacity-50 group-hover:opacity-100 transition-opacity"></i>
             </a>
-            <div v-else class="flex items-center gap-2 text-xs text-gray-600 italic">
+            <div v-else class="flex items-center gap-2 text-xs text-neutral-600 italic">
               <i class="bi bi-lock text-[10px]"></i>
               Repositório privado
             </div>
@@ -539,8 +539,8 @@ defineExpose({ fitGraph })
          HUD corners + status label (decorative)
          ══════════════════════════════════════════════════════════════════════ -->
     <div class="absolute top-4 left-4 z-10 pointer-events-none">
-      <span class="inline-flex items-center gap-1.5 text-[10px] font-medium tracking-[0.15em] uppercase text-gray-600">
-        <span class="w-1.5 h-1.5 rounded-full bg-emerald-500/70 animate-pulse"></span>
+      <span class="inline-flex items-center gap-1.5 text-[10px] font-medium tracking-[0.15em] uppercase text-neutral-600">
+        <span class="w-1.5 h-1.5 rounded-full bg-orange-500/70 animate-pulse"></span>
         Grafo Estático — Navegável
       </span>
     </div>
@@ -575,10 +575,10 @@ defineExpose({ fitGraph })
   background: transparent;
 }
 .sidebar-scroll::-webkit-scrollbar-thumb {
-  background-color: rgba(100, 116, 139, 0.3);
+  background-color: rgba(115, 115, 115, 0.3);
   border-radius: 4px;
 }
 .sidebar-scroll::-webkit-scrollbar-thumb:hover {
-  background-color: rgba(100, 116, 139, 0.5);
+  background-color: rgba(115, 115, 115, 0.5);
 }
 </style>
