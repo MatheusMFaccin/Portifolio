@@ -50,7 +50,7 @@ const viewMode = ref('cards')
         </div>
       </div>
 
-      <!-- Projetos em destaque: texto e logo invertem de lado a cada item -->
+      <!-- Projetos em destaque: texto e imagem invertem de lado a cada item -->
       <div v-if="viewMode === 'cards'" class="space-y-20 lg:space-y-28">
         <article
           v-for="(project, index) in store.projects"
@@ -58,6 +58,13 @@ const viewMode = ref('cards')
           class="group grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center"
         >
           <div class="relative z-10 min-w-0" :class="index % 2 ? 'lg:order-2' : ''">
+            <p
+              v-if="project.badge"
+              class="inline-flex items-center gap-2 rounded-full border border-violet-500/30 bg-violet-500/10 px-3 py-1 mb-3 text-xs font-semibold text-violet-300"
+            >
+              <i class="bi bi-mortarboard" aria-hidden="true" />
+              {{ project.badge }}
+            </p>
             <h3 class="text-2xl lg:text-3xl font-bold text-white leading-tight mb-5 break-words">
               {{ project.title }}
             </h3>
@@ -101,8 +108,24 @@ const viewMode = ref('cards')
             </p>
           </div>
 
-          <!-- Painel claro: parte dos logos é azul-escura e sumiria no fundo -->
           <div
+            v-if="project.screenshot"
+            class="aspect-[4/3] rounded-2xl overflow-hidden bg-slate-900 ring-8 ring-slate-900 shadow-2xl transition-shadow duration-300 group-hover:shadow-cyan-500/20"
+            :class="index % 2 ? 'lg:order-1' : ''"
+          >
+            <img
+              :src="project.screenshot"
+              :alt="project.screenshot_alt"
+              width="1360"
+              height="1020"
+              class="w-full h-full object-cover object-top"
+              loading="lazy"
+            />
+          </div>
+
+          <!-- Sem captura: painel claro, porque parte dos logos é azul-escura e sumiria no fundo -->
+          <div
+            v-else
             class="aspect-[4/3] rounded-2xl bg-gradient-to-br from-white to-slate-200 ring-8 ring-slate-900 shadow-2xl transition-shadow duration-300 group-hover:shadow-cyan-500/20 flex items-center justify-center p-8"
             :class="index % 2 ? 'lg:order-1 lg:pr-20' : 'lg:pl-20'"
           >

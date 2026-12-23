@@ -11,7 +11,7 @@ const chartContainer = ref(null)
 const chartInstance = shallowRef(null)
 
 // ─── Color palettes for project nodes (cyan/violet spectrum) ────────────────
-const PROJECT_COLORS = ['#06b6d4', '#8b5cf6', '#3b82f6', '#ec4899']
+const PROJECT_COLORS = ['#06b6d4', '#8b5cf6', '#3b82f6', '#ec4899', '#f97316']
 const TECH_COLOR     = '#334155'
 const TECH_BORDER    = '#475569'
 const LINK_COLOR     = 'rgba(148, 163, 184, 0.45)'
@@ -208,7 +208,34 @@ const graphData = computed(() => {
     })
   }
 
-  // 5) Centraliza tudo em (0,0) e calcula o bounding box
+  // 5) Afasta as tecnologias que caíram perto demais de outro nó (os projetos não se movem)
+  const techGap = 150
+  const projectGap = 185
+  const labelShift = 45 // o rótulo do projeto fica abaixo do ícone
+  for (let pass = 0; pass < 200; pass++) {
+    let moved = false
+    for (let i = 0; i < nodes.length; i++) {
+      for (let j = i + 1; j < nodes.length; j++) {
+        const a = nodes[i]
+        const b = nodes[j]
+        if (a.category === 0 && b.category === 0) continue
+        const dx = b.x - a.x || 0.01
+        const minGap = a.category === 0 ? projectGap : techGap
+        const dy = b.y - a.y - (a.category === 0 ? labelShift : 0) || 0.01
+        const dist = Math.hypot(dx, dy)
+        if (dist >= minGap - 0.5) continue
+        moved = true
+        // Os projetos vêm antes na lista, então só "a" pode ser projeto
+        const push = (minGap - dist) / dist / (a.category === 1 ? 2 : 1)
+        if (a.category === 1) { a.x -= dx * push; a.y -= dy * push }
+        b.x += dx * push
+        b.y += dy * push
+      }
+    }
+    if (!moved) break
+  }
+
+  // 6) Centraliza tudo em (0,0) e calcula o bounding box
   const nodePadding = 80 // Reduzido de 110 para 80 para permitir que fitGraph aplique maior zoom
   let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity
   nodes.forEach(n => {
@@ -325,9 +352,8 @@ function fitGraph() {
   const ch = chartInstance.value.getHeight()
   if (cw === 0 || ch === 0) return
   const pad = 80 // margem nas bordas (px)
-  const zoomX = (cw - pad * 2) / (halfW * 2)
-  const zoomY = (ch - pad * 2) / (halfH * 2)
-  const zoom = Math.min(zoomX, zoomY, 1) // não ultrapassa 1:1
+  // Com zoom 1 o ECharts já ajusta o grafo ao contêiner; aqui só sobra a margem
+  const zoom = Math.max(Math.min((cw - pad * 2) / cw, (ch - pad * 2) / ch), 0.5)
   // merge default — atualiza o zoom e fixa a centralização no centro do grafo (0,0)
   chartInstance.value.setOption({ series: [{ zoom, center: [0, 0] }] })
 }

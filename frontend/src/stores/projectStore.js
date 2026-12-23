@@ -3,21 +3,38 @@ import { ref } from 'vue'
 
 // ─── Dados estáticos do portfólio ───
 const projects = [
+  // Forja: descrever só em nível geral. Nunca mostrar nome, ícone ou telas do
+  // app da vítima (regras SEG-01/02 do projeto); a captura é da landing pública.
+  {
+    title: 'Forja Ignis',
+    description: 'Ecossistema de proteção para mulheres em situação de violência: um alerta silencioso avisa a rede de pessoas de confiança, que acompanha a localização ao vivo e pode agir na hora. Reúne aplicativos móveis, API em tempo real, provas cifradas, painel administrativo e site institucional.',
+    technologies: ['Flutter', 'FastAPI', 'Python', 'PostgreSQL', 'Redis', 'Vue.js', 'TypeScript', 'Docker'],
+    github_url: null,
+    screenshot: '/screenshots/forja.webp',
+    screenshot_alt: 'Página inicial do Forja Ignis, com a tela de alerta do app Forja Contato Seguro',
+  },
   {
     title: 'Categoriza Brasil',
     description: 'Um sistema onde a vigilancia pode avaliar os estabelecimentos que comercializam alimentos e emitir um selo de classificação',
+    screenshot: '/screenshots/categoriza.webp',
+    screenshot_alt: 'Lista de estabelecimentos do Categoriza Brasil com os selos de classificação',
     technologies: ['Django', 'Bootstrap5', 'PostgreSQL', 'Docker','Python'],
     github_url: null,
   },
   {
     title: 'Sistema de Analise Preditiva de Homicidios',
-    description: 'Um sistema que faz a predição da taxa de tentativa de homicidios no ano para cada cidade do RS e emite alertas.',
-    technologies: ['Django', 'CesiumJS', 'FastAPI', 'Docker','Python','Bootstrap5','PostgreSQL'],
+    badge: 'TFG · Trabalho Final de Graduação',
+    description: 'Meu Trabalho Final de Graduação: prevê as tentativas de homicídio por ano em cada município do RS, compara a previsão com os dados reais e destaca em um mapa 3D as cidades acima, dentro ou abaixo do esperado.',
+    screenshot: '/screenshots/tfg.webp',
+    screenshot_alt: 'Mapa 3D do Rio Grande do Sul com os municípios coloridos pela classificação da previsão',
+    technologies: ['Vue.js', 'TypeScript', 'CesiumJS', 'FastAPI', 'Python', 'Scikit-Learn', 'PostgreSQL', 'Docker'],
     github_url: 'https://github.com/MatheusMFaccin/Sistema-de-Analise-Preditiva-de-Homicidios-com-Geoprocessamento-3D-e-Alertas-Inteligentes',
   },
   {
     title: 'MoE Gating Network — USD/JPY Morphological Forecaster',
     description: 'Sistema quantitativo que utiliza Mixture of Experts (MoE) e Deep Learning para prever a morfologia de preços (OHLC) do par USD/JPY, com pipeline de denoising e validação Walk-Forward.',
+    screenshot: '/screenshots/moe.webp',
+    screenshot_alt: 'Painel de análise do MoE com a projeção, os especialistas, o erro por barra e os pesos do gating',
     technologies: ['Python', 'TensorFlow', 'Keras', 'MetaTrader5', 'Plotly', 'Scikit-Learn','Docker'],
     github_url: 'https://github.com/MatheusMFaccin/IA_TRADING',
   },
@@ -44,13 +61,17 @@ const contact = {
   github_url: 'https://github.com/MatheusMFaccin',
 }
 
+// Usados nos nós do grafo e como reserva nos cards sem captura de tela.
 const PROJECTS_LOGOS ={
+  'Forja Ignis': 'image:///forja_logo.webp',
   'Sistema de Analise Preditiva de Homicidios': 'image:///predicao_homicidios_logo.png',
   'MoE Gating Network — USD/JPY Morphological Forecaster': 'image:///moe_predicao.png',
   'Sistema de Avaliação Online de Artigos': 'image:///saoa_logo.png',
   'Categoriza Brasil': 'image:///categoriza_logo.png',
 }
 const TECH_ICONS = {
+  'Flutter': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg',
+  'Redis': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg',
   'Docker': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg',
   'Python': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg',
   'Django': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg',
