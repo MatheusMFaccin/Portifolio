@@ -1,0 +1,94 @@
+\documentclass{resume}
+
+\usepackage[left=0.4 in,top=0.3in,right=0.4 in,bottom=0.3in]{geometry}
+\usepackage{url}
+\usepackage{enumitem}
+
+\name{Matheus Machado Faccin}
+
+\address{ Santa Maria, RS, Brasil \\ (55) 99166-7971 \\ \href{mailto:faccinmatheus@gmail.com}{faccinmatheus@gmail.com} }
+\address{
+  \href{https://www.linkedin.com/in/matheus-faccin-407ba0219/}{linkedin.com/in/matheus-faccin-407ba0219} \\
+  \href{https://github.com/MatheusMFaccin}{github.com/MatheusMFaccin} \\
+  \href{https://matheusfaccin.is-a.dev/}{matheusfaccin.is-a.dev}
+}
+
+\begin{document}
+
+\begin{rSection}{Resumo Profissional}
+Estudante de Ciência da Computação e desenvolvedor \textbf{Full-Stack} com foco em \textbf{Ciência de Dados e Inteligência Artificial}. Tenho mais de 3 anos de experiência como freelancer. Desenvolvo sistemas completos, do banco de dados à interface: APIs com FastAPI e Django, front-ends com Vue.js e TypeScript, modelos preditivos em Python e ambientes com Docker.
+\end{rSection}
+
+\begin{rSection}{Educação}
+\vspace{0.2em}
+\textbf{Universidade Franciscana (UFN)} \hfill Santa Maria, RS \\
+{\bf Ciência da Computação} \hfill {02/2021 -- 07/2027}\\
+Trabalho Final de Graduação: Sistema de Análise Preditiva de Homicídios com Geoprocessamento 3D.
+\end{rSection}
+
+\begin{rSection}{Habilidades}
+\vspace{0.2em}
+\textbf{Front-end:} Vue.js, React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap. \\
+\textbf{Back-end:} Python, FastAPI, Django, APIs REST. \\
+\textbf{Machine Learning e Dados:} Scikit-Learn, TensorFlow, Keras, Pandas, NumPy, Plotly. \\
+\textbf{Geoprocessamento:} QGIS, CesiumJS, Geopandas, Rasterio. \\
+\textbf{Mobile, Banco de Dados e DevOps:} Flutter, PostgreSQL, Redis, Docker, GitHub Actions. \\
+\textbf{Idiomas:} Inglês (leitura de literatura técnica).
+\end{rSection}
+
+\begin{rSection}{Projetos}
+\vspace{0.2em}
+
+\textbf{Forja Ignis} \hfill Repositório privado \\
+\textit{Flutter, FastAPI, Python, PostgreSQL, Redis, Vue.js, TypeScript, Docker}
+\begin{itemize}[noitemsep, topsep=2pt]
+    \item Ecossistema de proteção para mulheres em situação de violência: um alerta silencioso avisa a rede de pessoas de confiança, que acompanha a localização ao vivo.
+    \item Reúne aplicativos móveis, API em tempo real, provas cifradas, painel administrativo e site institucional.
+\end{itemize}
+
+\vspace{0.5em}
+\textbf{Sistema de Análise Preditiva de Homicídios (TFG)} \hfill \href{https://github.com/MatheusMFaccin/Sistema-de-Analise-Preditiva-de-Homicidios-com-Geoprocessamento-3D-e-Alertas-Inteligentes}{Ver no GitHub} \\
+\textit{Vue.js, TypeScript, CesiumJS, FastAPI, Python, Scikit-Learn, PostgreSQL, Docker}
+\begin{itemize}[noitemsep, topsep=2pt]
+    \item Previsão das tentativas de homicídio por ano em cada município do RS, com regressão linear sobre 72 meses de dados históricos.
+    \item Mapa 3D interativo que compara a previsão com os dados reais e destaca as cidades acima, dentro ou abaixo do esperado.
+    \item Tratamento dos dados geoespaciais com Python e QGIS (Shapefile para GeoJSON e conversão de coordenadas).
+\end{itemize}
+
+\vspace{0.5em}
+\textbf{MoE Gating Network: Previsão do par USD/JPY} \hfill \href{https://github.com/MatheusMFaccin/IA_TRADING}{github.com/MatheusMFaccin/IA\_TRADING} \\
+\textit{Python, TensorFlow, Keras, MetaTrader 5, Plotly, Scikit-Learn, Docker}
+\begin{itemize}[noitemsep, topsep=2pt]
+    \item Sistema quantitativo com Mixture of Experts e Deep Learning (LSTM, Transformer) para prever a morfologia de preços (OHLC).
+    \item Pipeline de ingestão de dados via MetaTrader 5, com denoising das séries temporais e validação Walk-Forward.
+\end{itemize}
+
+\vspace{0.5em}
+\textbf{Sistema de Avaliação Online de Artigos (SAOA)} \hfill Repositório privado \\
+\textit{Django, Python, Bootstrap 5, PostgreSQL, Docker}
+\begin{itemize}[noitemsep, topsep=2pt]
+    \item Plataforma em que organizadores de eventos criam chamadas de trabalhos e pesquisadores enviam artigos para avaliação.
+\end{itemize}
+\end{rSection}
+
+\begin{rSection}{Experiência}
+\vspace{0.2em}
+
+\textbf{Projeto Categoriza Brasil (PIBIC/CNPq)} \hfill Santa Maria, RS \\
+\textit{Pesquisador Bolsista} \hfill 03/2023 -- 12/2023
+\begin{itemize}[noitemsep, topsep=2pt]
+    \item Sistema em que a vigilância avalia estabelecimentos que comercializam alimentos e emite um selo de classificação.
+    \item Back-end em Python e Django com PostgreSQL, e algoritmo de classificação baseado em dezenas de critérios técnicos.
+    \item Ambiente de produção com Docker e deploy automatizado via GitHub Actions.
+\end{itemize}
+
+\vspace{0.5em}
+\textbf{ITEC Parque / Equipe de Robótica Autônoma} \hfill Santa Maria, RS \\
+\textit{Bolsista PROBIT e Desenvolvedor Python} \hfill 01/2024 -- 12/2024
+\begin{itemize}[noitemsep, topsep=2pt]
+    \item Programação de microcontroladores em Python, com algoritmos em malha fechada e coleta de sensores em tempo real.
+    \item Monitoria e capacitação prática de dezenas de alunos em ferramentas de inovação e modelagem espacial.
+\end{itemize}
+\end{rSection}
+
+\end{document}
