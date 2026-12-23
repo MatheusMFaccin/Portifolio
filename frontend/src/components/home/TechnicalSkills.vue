@@ -2,7 +2,6 @@
 import { ref } from 'vue'
 import { techStackSection } from '../../data/homeData.js'
 import { useProjectStore } from '../../stores/projectStore.js'
-import { imageUrl } from '../../utils/imageUrl.js'
 
 const store = useProjectStore()
 
@@ -43,8 +42,8 @@ const areas = [
   skills: store.skills.filter((skill) => skill.category === area.name),
 }))
 
-// Uma tecnologia aberta por vez; começa com uma aberta para mostrar que há detalhes.
-const selected = ref(store.skills.find((skill) => skill.name === 'Python') ?? null)
+// Uma tecnologia aberta por vez; nenhuma aberta ao carregar a página.
+const selected = ref(null)
 
 function toggle(skill) {
   selected.value = selected.value?.name === skill.name ? null : skill
@@ -97,7 +96,7 @@ function toggle(skill) {
                       : 'ring-transparent group-hover:shadow-lg group-hover:shadow-orange-500/30'"
                   >
                     <img
-                      :src="imageUrl(store.TECH_ICONS[skill.name])"
+                      :src="store.TECH_ICONS[skill.name]"
                       alt=""
                       class="w-8 h-8 object-contain"
                       loading="lazy"

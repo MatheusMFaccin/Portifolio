@@ -1,10 +1,10 @@
 # Matheus Faccin — Portfólio
 
-Portfólio pessoal interativo com visualização de projetos, habilidades técnicas e contato. Construído com **Vue 3 + Vite + Pinia + ECharts-GL + Tailwind CSS**, com deploy containerizado via Docker.
+Portfólio pessoal interativo com visualização de projetos, habilidades técnicas e contato. Construído com **Vue 3 + Vite + Pinia + Three.js + Tailwind CSS**, com deploy containerizado via Docker.
 
 ## Funcionalidades
 
-- **Grafo interativo de projetos** — força-direcionado com nós de projetos e tecnologias, conexões por stack. Clique em qualquer nó para ver detalhes.
+- **Projetos em destaque** — cards com a tela de cada sistema, descrição e tecnologias.
 - **Habilidades técnicas** — ícones clicáveis das skills agrupadas por categoria.
 - **Circuito animado em WebGL** — fundo interativo com Three.js na seção Hero.
 - **Contato na navbar** — GitHub, LinkedIn e email (com cópia direta) sempre visíveis.
@@ -21,7 +21,6 @@ Portfólio pessoal interativo com visualização de projetos, habilidades técni
 | Build | Vite 8 |
 | Estado | Pinia |
 | Roteamento | Vue Router |
-| Gráficos | ECharts 6 + ECharts-GL |
 | 3D | Three.js (circuit background) |
 | Estilos | Tailwind CSS 4 |
 | Backend (contato) | FastAPI (porta 8000) |

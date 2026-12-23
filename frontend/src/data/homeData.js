@@ -42,8 +42,6 @@ export const heroResume = {
 export const projectsSection = {
   badge: 'Portfólio',
   title: 'Projetos',
-  graphDescription:
-    'Explore o grafo interativo abaixo. Clique nos nós para ver detalhes de cada projeto e as tecnologias utilizadas.',
   badgeColor: 'text-orange-400',
   githubLabel: 'Ver no GitHub',
   privateLabel: 'Repositório privado',

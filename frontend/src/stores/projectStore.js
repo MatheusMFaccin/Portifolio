@@ -1,5 +1,4 @@
 import { defineStore } from 'pinia'
-import { ref } from 'vue'
 
 // ─── Dados estáticos do portfólio ───
 const projects = [
@@ -61,37 +60,37 @@ const contact = {
   github_url: 'https://github.com/MatheusMFaccin',
 }
 
-// Usados nos nós do grafo e como reserva nos cards sem captura de tela.
+// Usados como reserva nos cards sem captura de tela.
 const PROJECTS_LOGOS ={
-  'Forja Ignis': 'image:///forja_logo.webp',
-  'Sistema de Analise Preditiva de Homicidios': 'image:///predicao_homicidios_logo.png',
-  'MoE Gating Network — USD/JPY Morphological Forecaster': 'image:///moe_predicao.png',
-  'Sistema de Avaliação Online de Artigos': 'image:///saoa_logo.png',
-  'Categoriza Brasil': 'image:///categoriza_logo.png',
+  'Forja Ignis': '/forja_logo.webp',
+  'Sistema de Analise Preditiva de Homicidios': '/predicao_homicidios_logo.png',
+  'MoE Gating Network — USD/JPY Morphological Forecaster': '/moe_predicao.png',
+  'Sistema de Avaliação Online de Artigos': '/saoa_logo.png',
+  'Categoriza Brasil': '/categoriza_logo.png',
 }
 const TECH_ICONS = {
-  'Flutter': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg',
-  'Redis': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg',
-  'Docker': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg',
-  'Python': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg',
-  'Django': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg',
-  'PostgreSQL': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg',
-  'FastAPI': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg',
-  'TensorFlow': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg',
-  'Scikit-Learn': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg',
-  'Bootstrap': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg',
-  'Bootstrap5': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg',
-  'Keras': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg',
-  'Vue.js': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg',
-  'Plotly': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/plotly/plotly-original.svg',
-  'CesiumJS': 'image:///celsiumjs.png',
-  'MetaTrader5': 'image:///MetaTrader_5.png',
-  'HTML': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg',
-  'CSS': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg',
-  'JavaScript': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg',
-  'TypeScript': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg',
-  'React': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg',
-  'Tailwind CSS': 'image://https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg',
+  'Flutter': 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg',
+  'Redis': 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redis/redis-original.svg',
+  'Docker': 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg',
+  'Python': 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg',
+  'Django': 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg',
+  'PostgreSQL': 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg',
+  'FastAPI': 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg',
+  'TensorFlow': 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg',
+  'Scikit-Learn': 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg',
+  'Bootstrap': 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg',
+  'Bootstrap5': 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg',
+  'Keras': 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/keras/keras-original.svg',
+  'Vue.js': 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg',
+  'Plotly': 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/plotly/plotly-original.svg',
+  'CesiumJS': '/celsiumjs.png',
+  'MetaTrader5': '/MetaTrader_5.png',
+  'HTML': 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg',
+  'CSS': 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg',
+  'JavaScript': 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg',
+  'TypeScript': 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg',
+  'React': 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg',
+  'Tailwind CSS': 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg',
 }
 
 const skills = [
@@ -114,43 +113,12 @@ const skills = [
 ]
 
 export const useProjectStore = defineStore('projects', () => {
-  // ── Reactive state ──
-  const selectedProject = ref(null)
-  const isRotating = ref(true)
-
-  // ── Getters: hub and non-hub city projects ──
-  const hubProject = () => projects.find((p) => p.city === 'São Paulo')
-  const otherProjects = () => projects.filter((p) => p.city !== 'São Paulo')
-
-  // ── Actions ──
-  function selectProjectByName(name) {
-    const project = projects.find((p) => p.title === name)
-    if (project) {
-      selectedProject.value = project
-      isRotating.value = false
-    }
-  }
-
-  function closePanel() {
-    selectedProject.value = null
-    isRotating.value = true
-  }
-
   return {
-    // Static data
     projects,
     services,
     contact,
     PROJECTS_LOGOS,
     TECH_ICONS,
     skills,
-    // Reactive state
-    selectedProject,
-    isRotating,
-    // Actions
-    selectProjectByName,
-    closePanel,
-    hubProject,
-    otherProjects,
   }
 })

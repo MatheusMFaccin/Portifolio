@@ -1,19 +1,8 @@
 <script setup>
-import { defineAsyncComponent, ref } from 'vue'
 import { projectsSection } from '../../data/homeData.js'
 import { useProjectStore } from '../../stores/projectStore.js'
-import { imageUrl } from '../../utils/imageUrl.js'
-
-// O grafo traz o ECharts inteiro: só carrega quando o visitante pede.
-const ProjectGraph = defineAsyncComponent(() => import('../ProjectGraph.vue'))
 
 const store = useProjectStore()
-
-const viewModes = [
-  { id: 'cards', label: 'Cards', icon: 'bi-view-stacked' },
-  { id: 'graph', label: 'Grafo', icon: 'bi-diagram-3' },
-]
-const viewMode = ref('cards')
 </script>
 
 <template>
@@ -26,32 +15,13 @@ const viewMode = ref('cards')
         >
           {{ projectsSection.badge }}
         </span>
-        <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">
+        <h2 class="text-3xl md:text-4xl font-bold text-white">
           {{ projectsSection.title }}
         </h2>
-
-        <div
-          role="group"
-          aria-label="Modo de visualização dos projetos"
-          class="inline-flex items-center bg-neutral-800/50 rounded-xl p-1 gap-1 border border-neutral-700/30"
-        >
-          <button
-            v-for="mode in viewModes"
-            :key="mode.id"
-            type="button"
-            class="flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium transition-colors duration-200 cursor-pointer focus-visible:outline-2 focus-visible:outline-orange-400"
-            :class="viewMode === mode.id ? 'bg-neutral-700 text-orange-400' : 'text-neutral-400 hover:text-neutral-200'"
-            :aria-pressed="viewMode === mode.id"
-            @click="viewMode = mode.id"
-          >
-            <i class="bi" :class="mode.icon" aria-hidden="true" />
-            {{ mode.label }}
-          </button>
-        </div>
       </div>
 
       <!-- Projetos em destaque: texto e imagem invertem de lado a cada item -->
-      <div v-if="viewMode === 'cards'" class="space-y-20 lg:space-y-28">
+      <div class="space-y-20 lg:space-y-28">
         <article
           v-for="(project, index) in store.projects"
           :key="project.title"
@@ -84,7 +54,7 @@ const viewMode = ref('cards')
                 class="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 py-1 pl-1 pr-3 text-xs font-medium text-neutral-200"
               >
                 <span class="w-6 h-6 rounded-full bg-neutral-100 flex items-center justify-center shrink-0">
-                  <img :src="imageUrl(store.TECH_ICONS[tech])" alt="" class="w-4 h-4 object-contain" loading="lazy" />
+                  <img :src="store.TECH_ICONS[tech]" alt="" class="w-4 h-4 object-contain" loading="lazy" />
                 </span>
                 {{ tech }}
               </li>
@@ -130,22 +100,13 @@ const viewMode = ref('cards')
             :class="index % 2 ? 'lg:order-1 lg:pr-20' : 'lg:pl-20'"
           >
             <img
-              :src="imageUrl(store.PROJECTS_LOGOS[project.title])"
+              :src="store.PROJECTS_LOGOS[project.title]"
               :alt="`Logo do projeto ${project.title}`"
               class="max-w-full max-h-full object-contain"
               loading="lazy"
             />
           </div>
         </article>
-      </div>
-
-      <div v-else>
-        <p class="text-neutral-400 text-sm leading-relaxed text-center max-w-3xl mx-auto mb-6">
-          {{ projectsSection.graphDescription }}
-        </p>
-        <div class="rounded-xl overflow-hidden shadow-2xl border border-neutral-700/60 bg-neutral-900/60 h-[400px] sm:h-[500px] lg:h-[600px]">
-          <ProjectGraph />
-        </div>
       </div>
     </div>
   </section>

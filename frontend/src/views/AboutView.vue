@@ -28,9 +28,9 @@
         <p>
           Este portfólio utiliza 
           <strong class="text-neutral-900 dark:text-neutral-200 font-medium">Vue 3</strong>,
-          <strong class="text-neutral-900 dark:text-neutral-200 font-medium">ECharts-GL</strong>
+          <strong class="text-neutral-900 dark:text-neutral-200 font-medium">Three.js</strong>
           e <strong class="text-neutral-900 dark:text-neutral-200 font-medium">TailwindCSS</strong> para entregar 
-          uma experiência interativa de visualização de dados geoespaciais.
+          uma experiência visual interativa.
         </p>
       </div>
     </div>
