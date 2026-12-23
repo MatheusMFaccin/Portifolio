@@ -36,6 +36,5 @@ function scrollTo(id) {
     <HeroSection @scroll-to="scrollTo" />
     <TechnicalSkills />
     <ProjectsSection />
-    <AboutSection />
   </div>
 </template>
