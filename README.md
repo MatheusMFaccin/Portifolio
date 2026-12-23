@@ -6,9 +6,9 @@ Portfólio pessoal interativo com visualização de projetos, habilidades técni
 
 - **Grafo interativo de projetos** — força-direcionado com nós de projetos e tecnologias, conexões por stack. Clique em qualquer nó para ver detalhes.
 - **Habilidades técnicas** — visualização flip-card com gráfico radar (ECharts) e accordion de skills agrupadas por categoria com barras de proficiência.
-- **Serviços** — cards de apresentação (Modelos Preditivos, Análise de Dados, Visão Computacional).
 - **Circuito animado em WebGL** — fundo interativo com Three.js na seção Hero.
-- **Seção de Contato** — links para GitHub, LinkedIn, Instagram e email com cópia direta.
+- **Contato na navbar** — GitHub, LinkedIn e email (com cópia direta) sempre visíveis.
+- **Sobre mim** — apresentação curta no final da página.
 - **Formulário de contato** — integração com API FastAPI + Resend para envio de mensagens.
 - **Currículo para download** — PDF estático hospedado na aplicação.
 - **Tema cyberpunk escuro** — paleta ciano/violeta, gradientes, efeitos de glow.

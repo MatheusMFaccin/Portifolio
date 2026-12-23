@@ -6,11 +6,12 @@
 
 export const navLinks = [
   { label: 'Início', target: 'hero' },
-  { label: 'Serviços', target: 'servicos' },
-  { label: 'Projetos', target: 'projetos' },
   { label: 'Tecnologias', target: 'tecnologias' },
-  { label: 'Contato', target: 'contato' },
+  { label: 'Projetos', target: 'projetos' },
+  { label: 'Sobre mim', target: 'sobre' },
 ]
+
+export const contactEmail = 'faccinmatheus@gmail.com'
 
 export const heroBadge = {
   text: 'Ciência de Dados · Inteligência Artificial',
@@ -38,41 +39,6 @@ export const heroResume = {
   icon: 'bi-file-earmark-pdf',
 }
 
-export const servicesSection = {
-  badge: 'O que eu faço',
-  title: 'Meus Serviços',
-}
-
-export const services = [
-  {
-    icon: 'bi-cpu',
-    title: 'Modelos Preditivos',
-    description:
-      'Desenvolvimento de modelos de Machine Learning e Deep Learning para previsão de séries temporais, classificação e regressão com validação rigorosa.',
-    gradient: 'from-cyan-500/20 to-blue-600/20',
-    border: 'border-cyan-500/30',
-    iconColor: 'text-cyan-400',
-  },
-  {
-    icon: 'bi-bar-chart-line',
-    title: 'Análise de Dados',
-    description:
-      'Extração de insights a partir de grandes volumes de dados. Dashboards interativos, ETL pipelines e storytelling orientado a dados.',
-    gradient: 'from-violet-500/20 to-purple-600/20',
-    border: 'border-violet-500/30',
-    iconColor: 'text-violet-400',
-  },
-  {
-    icon: 'bi-eye',
-    title: 'Visão Computacional',
-    description:
-      'Sistemas de detecção de objetos, segmentação semântica e classificação de imagens utilizando redes convolucionais e modelos estado-da-arte.',
-    gradient: 'from-emerald-500/20 to-teal-600/20',
-    border: 'border-emerald-500/30',
-    iconColor: 'text-emerald-400',
-  },
-]
-
 export const projectsSection = {
   badge: 'Portfólio',
   title: 'Projetos',
@@ -81,12 +47,6 @@ export const projectsSection = {
   badgeColor: 'text-violet-400',
   githubLabel: 'Ver no GitHub',
   privateLabel: 'Repositório privado',
-}
-
-export const contactSection = {
-  badge: 'Vamos conversar',
-  title: 'Contato',
-  badgeColor: 'text-cyan-400',
 }
 
 export const contactForm = {
@@ -144,7 +104,7 @@ export const socialLinks = [
     hoverBg: 'hover:bg-pink-500/10',
   },
   {
-    href: 'mailto:faccinmatheus@gmail.com',
+    href: 'mailto:' + contactEmail,
     icon: 'bi bi-envelope',
     label: 'Email',
     hoverColor: 'hover:text-cyan-400',
@@ -174,10 +134,11 @@ export const profileHeaderData = {
 }
 
 export const aboutMeData = {
-  title: 'Sobre Mim',
+  badge: 'Quem sou eu',
+  title: 'Sobre mim',
   paragraphs: [
-    'Desenvolvedor Full-Stack especializado em Python, Django e FastAPI, com atuação em Ciência de Dados, Machine Learning e infraestrutura DevOps. Crio plataformas completas — do banco de dados à interface — focadas em resolver problemas de negócio complexos com tecnologia de ponta.',
-    'Este portfólio utiliza Vue 3, ECharts-GL e TailwindCSS para entregar uma visualização interativa de dados geoespaciais.',
+    'Meu nome é Matheus Faccin e tenho 23 anos.',
+    'Entrei na faculdade de Ciência da Computação em 2021 e tenho mais de 3 anos de experiência trabalhando como freelancer.',
   ],
 }
 

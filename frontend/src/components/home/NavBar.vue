@@ -1,5 +1,6 @@
 <script setup>
 import { navLinks } from '../../data/homeData.js'
+import NavContact from './NavContact.vue'
 
 defineProps({
   isScrolled: Boolean,
@@ -47,14 +48,17 @@ const emit = defineEmits(['scroll-to', 'toggle-menu'])
         </li>
       </ul>
 
-      <!-- Mobile Hamburger -->
-      <button
-        @click="$emit('toggle-menu')"
-        class="md:hidden w-10 h-10 flex items-center justify-center rounded-lg text-gray-400 hover:text-white hover:bg-white/10 transition-colors cursor-pointer bg-transparent border-none"
-        aria-label="Menu"
-      >
-        <i class="bi text-xl" :class="mobileMenuOpen ? 'bi-x-lg' : 'bi-list'" />
-      </button>
+      <!-- Contato sempre visível + menu mobile -->
+      <div class="flex items-center">
+        <NavContact />
+        <button
+          @click="$emit('toggle-menu')"
+          class="md:hidden w-10 h-10 flex items-center justify-center rounded-lg text-gray-400 hover:text-white hover:bg-white/10 transition-colors cursor-pointer bg-transparent border-none"
+          aria-label="Menu"
+        >
+          <i class="bi text-xl" :class="mobileMenuOpen ? 'bi-x-lg' : 'bi-list'" />
+        </button>
+      </div>
     </div>
 
     <!-- Mobile Menu -->

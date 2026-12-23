@@ -3,10 +3,9 @@ import { ref, onMounted } from 'vue'
 
 import NavBar from '../components/home/NavBar.vue'
 import HeroSection from '../components/home/HeroSection.vue'
-import ServicesSection from '../components/home/ServicesSection.vue'
-import ProjectsSection from '../components/home/ProjectsSection.vue'
 import TechnicalSkills from '../components/home/TechnicalSkills.vue'
-import ContactSection from '../components/home/ContactSection.vue'
+import ProjectsSection from '../components/home/ProjectsSection.vue'
+import AboutSection from '../components/home/AboutSection.vue'
 
 /* ── Navbar scroll state ── */
 const isScrolled = ref(false)
@@ -35,9 +34,8 @@ function scrollTo(id) {
     />
 
     <HeroSection @scroll-to="scrollTo" />
-    <ServicesSection />
-    <ProjectsSection />
     <TechnicalSkills />
-    <ContactSection />
+    <ProjectsSection />
+    <AboutSection />
   </div>
 </template>
